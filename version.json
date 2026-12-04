@@ -1,7 +1,7 @@
 {
-  "build": 18,
-  "version": "0.0.13",
+  "build": 20,
+  "version": "0.0.14",
   "size": 3002880,
-  "sha256": "5db021e8822cbbd43dd5636dc8ea195ce21e3610d2ae6d79c4c7bd290e63ef32",
+  "sha256": "daa4e2959da54e02b28fed109c18eea9c169f8c9736af2e9cf554b09ee84ca39",
   "url": "https://raw.githubusercontent.com/ThePrecisionTechnician/Gagarin-Titov/main/winmm.dll"
 }
